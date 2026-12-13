@@ -1,0 +1,21 @@
+
+# Data handling
+pandas
+numpy
+
+# Data visualization
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+joblib
+
+# Dashboard
+streamlit
+
+# Jupyter notebooks
+jupyter
+
+# Testing
+pytest
