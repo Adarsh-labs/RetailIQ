@@ -58,3 +58,28 @@ Dataset preparation and exploration.
 - reports/customer_spending_distribution.png
 
 **Dataset:** Synthetic demonstration data.
+
+
+
+### Inventory Analytics and Visualization Module
+
+**Status:** Completed
+
+The Inventory Analytics module was developed to monitor product stock levels and support inventory-related decisions.
+
+Key functionalities implemented:
+- Overall inventory analysis.
+- Product-wise stock status monitoring.
+- Low-stock and out-of-stock identification.
+- Category-wise inventory valuation.
+- Reorder quantity recommendations.
+- Inventory consistency verification.
+
+Three visualizations were generated:
+1. Product-wise Stock Status.
+2. Category-wise Inventory Value.
+3. Low-stock Product Analysis.
+
+**Testing:** The module executed successfully using the synthetic demonstration dataset. Inventory valuation consistency was verified.
+
+**Note:** Inventory results are based on synthetic data. Stock levels are currently static and are not automatically reduced when orders are placed.
