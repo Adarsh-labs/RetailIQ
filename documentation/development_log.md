@@ -31,3 +31,30 @@ Development environment setup completed successfully.
 
 ### Next Step
 Dataset preparation and exploration.
+
+
+## Customer Analytics Module
+
+**Status:** Completed
+
+### Work Completed
+- Developed customer performance analysis.
+- Calculated repeat customer rate and average order value.
+- Identified top customers by spending.
+- Performed city-wise customer analysis.
+- Implemented RFM analysis using Recency, Frequency and Monetary metrics.
+- Segmented customers into six categories.
+- Generated customer segment distribution visualization.
+- Generated revenue by customer segment visualization.
+- Generated customer spending distribution visualization.
+
+### Output Files
+- src/analytics/customer_analysis.py
+- src/analytics/rfm_analysis.py
+- src/analytics/customer_visualization.py
+- data/processed/customer_rfm.csv
+- reports/customer_segment_distribution.png
+- reports/segment_revenue.png
+- reports/customer_spending_distribution.png
+
+**Dataset:** Synthetic demonstration data.
