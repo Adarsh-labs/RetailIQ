@@ -1,10 +1,16 @@
 
+import sys
+
 import pandas as pd
 from pathlib import Path
 
 # Project paths
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 DATA_PATH = PROJECT_ROOT / "data" / "raw"
+
+# Optional dataset folder, for example: validate_dataset.py v2
+if len(sys.argv) > 1:
+    DATA_PATH = DATA_PATH / sys.argv[1]
 
 # Load datasets
 products = pd.read_csv(DATA_PATH / "products.csv")
