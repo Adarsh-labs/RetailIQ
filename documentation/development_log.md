@@ -83,3 +83,17 @@ Three visualizations were generated:
 **Testing:** The module executed successfully using the synthetic demonstration dataset. Inventory valuation consistency was verified.
 
 **Note:** Inventory results are based on synthetic data. Stock levels are currently static and are not automatically reduced when orders are placed.
+
+
+Add-Content documentation\development_log.md @"
+
+## Demand Forecasting Module
+
+**Status:** Completed
+
+- Created synthetic dataset v2 with designed demand patterns (original data kept).
+- Used chronological validation and test periods with a 14-day horizon.
+- Compared baselines, Linear Regression, Random Forest and Gradient Boosting.
+- Gradient Boosting test MAE: 1.699 (weekday average baseline: 1.793).
+- Limitation: results come from synthetic data and do not show real-shop accuracy.
+"@
