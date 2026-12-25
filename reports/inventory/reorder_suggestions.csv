@@ -1,0 +1,31 @@
+product_id,product_name,stock_quantity,reorder_level,cost_price,forecast_14_days,order_quantity,estimated_cost,status
+P001,Chicken Curry,62,16,155,142.35,97,15035,Reorder soon
+P008,Kaju Katli,24,9,567,105.92,91,51597,Reorder soon
+P007,Gulab Jamun,38,12,576,115.47,90,51840,Reorder soon
+P003,Rasgulla,35,5,425,116.11999999999999,87,36975,Reorder soon
+P013,Mutton Biryani,18,15,404,79.7,77,31108,Reorder soon
+P012,Chicken Tikka,80,10,455,143.46,74,33670,Reorder soon
+P019,Cold Coffee,20,18,512,69.47,68,34816,Reorder soon
+P021,Aloo Bhujia,17,5,508,70.02,59,29972,Reorder soon
+P028,Banana Chips,16,15,403,51.58,51,20553,Reorder soon
+P016,Motichoor Laddu,17,7,547,49.339999999999996,40,21880,Reorder soon
+P023,Namkeen Mix,44,14,607,65.09,36,21852,Reorder soon
+P025,Aam Panna,14,19,87,25.09,31,2697,Low stock
+P004,Chicken Biryani,98,11,280,112.38,26,7280,Reorder soon
+P027,Khakhra,37,11,406,47.17,22,8932,Reorder soon
+P020,Chicken Roll,90,7,703,103.69,21,14763,Reorder soon
+P022,Peda,44,9,236,52.42,18,4248,Reorder soon
+P015,Mango Shake,10,5,430,21.47,17,7310,Reorder soon
+P002,Sweet Lassi,33,6,174,36.86,10,1740,Reorder soon
+P009,Egg Curry,54,7,304,51.96,5,1520,Reorder soon
+P024,Sugarcane Juice,42,11,453,32.12,2,906,Reorder soon
+P005,Mutton Curry,69,11,40,57.980000000000004,0,0,OK
+P006,Buttermilk,50,18,147,20.86,0,0,OK
+P014,Fish Curry,97,7,375,58.37,0,0,OK
+P011,Fish Fry,98,12,50,52.35,0,0,OK
+P010,Samosa Pack,74,16,339,27.97,0,0,OK
+P018,Badam Milk,72,19,385,20.95,0,0,OK
+P017,Lemonade,97,9,159,56.69,0,0,OK
+P026,Mathri,50,18,282,31.46,0,0,OK
+P029,Thandai,82,13,42,66.6,0,0,OK
+P030,Rose Sharbat,81,19,497,58.95,0,0,OK
