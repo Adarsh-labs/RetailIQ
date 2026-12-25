@@ -68,9 +68,9 @@ def daily_demand(products, dates, rng):
         yearly_growth = rng.uniform(-0.15, 0.30)
         swing, peak_day = YEARLY[category]
 
-        weekly = np.array(WEEKLY[category])[dates.dayofweek]
+        weekly = np.array(WEEKLY[category])[dates.day_of_week]
         yearly = 1 + swing * np.cos(
-            2 * np.pi * (dates.dayofyear.to_numpy() - peak_day) / 365.25
+            2 * np.pi * (dates.day_of_year.to_numpy() - peak_day) / 365.25
         )
         trend = 1 + yearly_growth * day_number / 365
         demand[:, column] = base * weekly * yearly * trend

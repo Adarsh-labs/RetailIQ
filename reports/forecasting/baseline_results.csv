@@ -1,0 +1,5 @@
+method,MAE,RMSE,WAPE_%
+8-week weekday average,1.921,2.524,40.368
+28-day moving average,1.969,2.603,41.384
+Same weekday last week,2.382,3.134,50.063
+Last value,2.965,3.85,62.322

@@ -49,7 +49,7 @@ def main():
     daily_category = (
         demand.groupby(["date", "category"])["units_sold"].sum().unstack()
     )
-    weekly = daily_category.groupby(daily_category.index.dayofweek).mean()
+    weekly = daily_category.groupby(daily_category.index.day_of_week).mean()
     weekly.index = DAY_NAMES
     figure, axis = plt.subplots(figsize=(10, 5))
     weekly.plot(ax=axis, marker="o")
