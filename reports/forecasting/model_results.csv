@@ -1,0 +1,5 @@
+method,MAE,RMSE,WAPE_%
+Gradient Boosting,1.77,2.343,37.203
+Random Forest,1.79,2.358,37.627
+Linear Regression,1.842,2.422,38.72
+8-week weekday average,1.921,2.524,40.368

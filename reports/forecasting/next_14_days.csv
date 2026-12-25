@@ -1,0 +1,421 @@
+date,product_id,predicted_units,product_name
+2026-12-14,P001,7.73,Chicken Curry
+2026-12-14,P002,2.08,Sweet Lassi
+2026-12-14,P003,6.85,Rasgulla
+2026-12-14,P004,6.47,Chicken Biryani
+2026-12-14,P005,3.42,Mutton Curry
+2026-12-14,P006,1.34,Buttermilk
+2026-12-14,P007,7.36,Gulab Jamun
+2026-12-14,P008,6.46,Kaju Katli
+2026-12-14,P009,2.74,Egg Curry
+2026-12-14,P010,1.83,Samosa Pack
+2026-12-14,P011,3.01,Fish Fry
+2026-12-14,P012,8.67,Chicken Tikka
+2026-12-14,P013,4.75,Mutton Biryani
+2026-12-14,P014,3.28,Fish Curry
+2026-12-14,P015,1.38,Mango Shake
+2026-12-14,P016,3.08,Motichoor Laddu
+2026-12-14,P017,4.09,Lemonade
+2026-12-14,P018,1.35,Badam Milk
+2026-12-14,P019,4.57,Cold Coffee
+2026-12-14,P020,6.32,Chicken Roll
+2026-12-14,P021,4.39,Aloo Bhujia
+2026-12-14,P022,3.23,Peda
+2026-12-14,P023,4.28,Namkeen Mix
+2026-12-14,P024,1.96,Sugarcane Juice
+2026-12-14,P025,1.57,Aam Panna
+2026-12-14,P026,1.96,Mathri
+2026-12-14,P027,3.47,Khakhra
+2026-12-14,P028,3.32,Banana Chips
+2026-12-14,P029,4.19,Thandai
+2026-12-14,P030,4.09,Rose Sharbat
+2026-12-15,P001,7.24,Chicken Curry
+2026-12-15,P002,2.29,Sweet Lassi
+2026-12-15,P003,6.06,Rasgulla
+2026-12-15,P004,5.98,Chicken Biryani
+2026-12-15,P005,2.95,Mutton Curry
+2026-12-15,P006,1.3,Buttermilk
+2026-12-15,P007,6.42,Gulab Jamun
+2026-12-15,P008,6.62,Kaju Katli
+2026-12-15,P009,2.74,Egg Curry
+2026-12-15,P010,1.76,Samosa Pack
+2026-12-15,P011,2.8,Fish Fry
+2026-12-15,P012,8.02,Chicken Tikka
+2026-12-15,P013,4.05,Mutton Biryani
+2026-12-15,P014,2.95,Fish Curry
+2026-12-15,P015,1.37,Mango Shake
+2026-12-15,P016,2.68,Motichoor Laddu
+2026-12-15,P017,3.31,Lemonade
+2026-12-15,P018,1.3,Badam Milk
+2026-12-15,P019,4.18,Cold Coffee
+2026-12-15,P020,5.63,Chicken Roll
+2026-12-15,P021,4.2,Aloo Bhujia
+2026-12-15,P022,3.64,Peda
+2026-12-15,P023,4.13,Namkeen Mix
+2026-12-15,P024,1.94,Sugarcane Juice
+2026-12-15,P025,1.6,Aam Panna
+2026-12-15,P026,2.12,Mathri
+2026-12-15,P027,2.73,Khakhra
+2026-12-15,P028,3.18,Banana Chips
+2026-12-15,P029,4.04,Thandai
+2026-12-15,P030,3.62,Rose Sharbat
+2026-12-16,P001,9.79,Chicken Curry
+2026-12-16,P002,2.47,Sweet Lassi
+2026-12-16,P003,8.19,Rasgulla
+2026-12-16,P004,6.75,Chicken Biryani
+2026-12-16,P005,3.66,Mutton Curry
+2026-12-16,P006,1.45,Buttermilk
+2026-12-16,P007,6.74,Gulab Jamun
+2026-12-16,P008,7.3,Kaju Katli
+2026-12-16,P009,3.08,Egg Curry
+2026-12-16,P010,1.91,Samosa Pack
+2026-12-16,P011,3.31,Fish Fry
+2026-12-16,P012,9.59,Chicken Tikka
+2026-12-16,P013,4.81,Mutton Biryani
+2026-12-16,P014,3.84,Fish Curry
+2026-12-16,P015,1.48,Mango Shake
+2026-12-16,P016,3.16,Motichoor Laddu
+2026-12-16,P017,3.65,Lemonade
+2026-12-16,P018,1.45,Badam Milk
+2026-12-16,P019,4.79,Cold Coffee
+2026-12-16,P020,6.0,Chicken Roll
+2026-12-16,P021,4.49,Aloo Bhujia
+2026-12-16,P022,3.3,Peda
+2026-12-16,P023,4.37,Namkeen Mix
+2026-12-16,P024,2.04,Sugarcane Juice
+2026-12-16,P025,1.69,Aam Panna
+2026-12-16,P026,2.07,Mathri
+2026-12-16,P027,3.23,Khakhra
+2026-12-16,P028,3.45,Banana Chips
+2026-12-16,P029,4.33,Thandai
+2026-12-16,P030,3.79,Rose Sharbat
+2026-12-17,P001,9.69,Chicken Curry
+2026-12-17,P002,2.59,Sweet Lassi
+2026-12-17,P003,7.52,Rasgulla
+2026-12-17,P004,6.91,Chicken Biryani
+2026-12-17,P005,3.58,Mutton Curry
+2026-12-17,P006,1.45,Buttermilk
+2026-12-17,P007,7.95,Gulab Jamun
+2026-12-17,P008,6.77,Kaju Katli
+2026-12-17,P009,3.24,Egg Curry
+2026-12-17,P010,1.92,Samosa Pack
+2026-12-17,P011,3.05,Fish Fry
+2026-12-17,P012,9.21,Chicken Tikka
+2026-12-17,P013,4.53,Mutton Biryani
+2026-12-17,P014,3.51,Fish Curry
+2026-12-17,P015,1.48,Mango Shake
+2026-12-17,P016,3.18,Motichoor Laddu
+2026-12-17,P017,4.23,Lemonade
+2026-12-17,P018,1.46,Badam Milk
+2026-12-17,P019,4.7,Cold Coffee
+2026-12-17,P020,6.16,Chicken Roll
+2026-12-17,P021,4.9,Aloo Bhujia
+2026-12-17,P022,3.11,Peda
+2026-12-17,P023,4.38,Namkeen Mix
+2026-12-17,P024,2.37,Sugarcane Juice
+2026-12-17,P025,1.74,Aam Panna
+2026-12-17,P026,2.1,Mathri
+2026-12-17,P027,3.11,Khakhra
+2026-12-17,P028,3.87,Banana Chips
+2026-12-17,P029,4.45,Thandai
+2026-12-17,P030,4.37,Rose Sharbat
+2026-12-18,P001,10.58,Chicken Curry
+2026-12-18,P002,2.49,Sweet Lassi
+2026-12-18,P003,8.5,Rasgulla
+2026-12-18,P004,9.17,Chicken Biryani
+2026-12-18,P005,4.49,Mutton Curry
+2026-12-18,P006,1.48,Buttermilk
+2026-12-18,P007,9.27,Gulab Jamun
+2026-12-18,P008,7.78,Kaju Katli
+2026-12-18,P009,3.76,Egg Curry
+2026-12-18,P010,1.99,Samosa Pack
+2026-12-18,P011,3.92,Fish Fry
+2026-12-18,P012,10.38,Chicken Tikka
+2026-12-18,P013,5.71,Mutton Biryani
+2026-12-18,P014,4.46,Fish Curry
+2026-12-18,P015,1.51,Mango Shake
+2026-12-18,P016,3.65,Motichoor Laddu
+2026-12-18,P017,3.92,Lemonade
+2026-12-18,P018,1.49,Badam Milk
+2026-12-18,P019,5.56,Cold Coffee
+2026-12-18,P020,8.16,Chicken Roll
+2026-12-18,P021,5.71,Aloo Bhujia
+2026-12-18,P022,4.48,Peda
+2026-12-18,P023,4.88,Namkeen Mix
+2026-12-18,P024,2.1,Sugarcane Juice
+2026-12-18,P025,1.77,Aam Panna
+2026-12-18,P026,2.09,Mathri
+2026-12-18,P027,3.87,Khakhra
+2026-12-18,P028,4.05,Banana Chips
+2026-12-18,P029,5.26,Thandai
+2026-12-18,P030,4.28,Rose Sharbat
+2026-12-19,P001,12.05,Chicken Curry
+2026-12-19,P002,2.84,Sweet Lassi
+2026-12-19,P003,11.57,Rasgulla
+2026-12-19,P004,9.96,Chicken Biryani
+2026-12-19,P005,5.17,Mutton Curry
+2026-12-19,P006,1.54,Buttermilk
+2026-12-19,P007,10.13,Gulab Jamun
+2026-12-19,P008,8.44,Kaju Katli
+2026-12-19,P009,4.91,Egg Curry
+2026-12-19,P010,2.12,Samosa Pack
+2026-12-19,P011,4.59,Fish Fry
+2026-12-19,P012,11.82,Chicken Tikka
+2026-12-19,P013,7.3,Mutton Biryani
+2026-12-19,P014,4.85,Fish Curry
+2026-12-19,P015,1.59,Mango Shake
+2026-12-19,P016,4.26,Motichoor Laddu
+2026-12-19,P017,4.27,Lemonade
+2026-12-19,P018,1.54,Badam Milk
+2026-12-19,P019,5.96,Cold Coffee
+2026-12-19,P020,9.07,Chicken Roll
+2026-12-19,P021,5.71,Aloo Bhujia
+2026-12-19,P022,4.34,Peda
+2026-12-19,P023,5.43,Namkeen Mix
+2026-12-19,P024,2.29,Sugarcane Juice
+2026-12-19,P025,1.86,Aam Panna
+2026-12-19,P026,2.49,Mathri
+2026-12-19,P027,3.47,Khakhra
+2026-12-19,P028,4.0,Banana Chips
+2026-12-19,P029,5.46,Thandai
+2026-12-19,P030,4.48,Rose Sharbat
+2026-12-20,P001,13.83,Chicken Curry
+2026-12-20,P002,3.35,Sweet Lassi
+2026-12-20,P003,9.66,Rasgulla
+2026-12-20,P004,10.75,Chicken Biryani
+2026-12-20,P005,5.69,Mutton Curry
+2026-12-20,P006,1.52,Buttermilk
+2026-12-20,P007,9.84,Gulab Jamun
+2026-12-20,P008,9.68,Kaju Katli
+2026-12-20,P009,5.49,Egg Curry
+2026-12-20,P010,2.17,Samosa Pack
+2026-12-20,P011,5.48,Fish Fry
+2026-12-20,P012,13.87,Chicken Tikka
+2026-12-20,P013,8.49,Mutton Biryani
+2026-12-20,P014,6.27,Fish Curry
+2026-12-20,P015,1.58,Mango Shake
+2026-12-20,P016,4.71,Motichoor Laddu
+2026-12-20,P017,4.88,Lemonade
+2026-12-20,P018,1.55,Badam Milk
+2026-12-20,P019,5.36,Cold Coffee
+2026-12-20,P020,10.76,Chicken Roll
+2026-12-20,P021,5.58,Aloo Bhujia
+2026-12-20,P022,4.08,Peda
+2026-12-20,P023,5.01,Namkeen Mix
+2026-12-20,P024,3.08,Sugarcane Juice
+2026-12-20,P025,1.91,Aam Panna
+2026-12-20,P026,2.74,Mathri
+2026-12-20,P027,3.65,Khakhra
+2026-12-20,P028,3.86,Banana Chips
+2026-12-20,P029,5.91,Thandai
+2026-12-20,P030,5.13,Rose Sharbat
+2026-12-21,P001,7.85,Chicken Curry
+2026-12-21,P002,2.2,Sweet Lassi
+2026-12-21,P003,6.62,Rasgulla
+2026-12-21,P004,6.58,Chicken Biryani
+2026-12-21,P005,3.55,Mutton Curry
+2026-12-21,P006,1.43,Buttermilk
+2026-12-21,P007,7.31,Gulab Jamun
+2026-12-21,P008,6.4,Kaju Katli
+2026-12-21,P009,2.84,Egg Curry
+2026-12-21,P010,1.87,Samosa Pack
+2026-12-21,P011,3.12,Fish Fry
+2026-12-21,P012,8.61,Chicken Tikka
+2026-12-21,P013,4.93,Mutton Biryani
+2026-12-21,P014,3.41,Fish Curry
+2026-12-21,P015,1.43,Mango Shake
+2026-12-21,P016,3.05,Motichoor Laddu
+2026-12-21,P017,4.2,Lemonade
+2026-12-21,P018,1.4,Badam Milk
+2026-12-21,P019,4.67,Cold Coffee
+2026-12-21,P020,6.32,Chicken Roll
+2026-12-21,P021,4.42,Aloo Bhujia
+2026-12-21,P022,3.25,Peda
+2026-12-21,P023,4.32,Namkeen Mix
+2026-12-21,P024,2.03,Sugarcane Juice
+2026-12-21,P025,1.65,Aam Panna
+2026-12-21,P026,2.0,Mathri
+2026-12-21,P027,3.49,Khakhra
+2026-12-21,P028,3.34,Banana Chips
+2026-12-21,P029,4.36,Thandai
+2026-12-21,P030,4.18,Rose Sharbat
+2026-12-22,P001,7.17,Chicken Curry
+2026-12-22,P002,2.33,Sweet Lassi
+2026-12-22,P003,5.85,Rasgulla
+2026-12-22,P004,5.89,Chicken Biryani
+2026-12-22,P005,2.92,Mutton Curry
+2026-12-22,P006,1.36,Buttermilk
+2026-12-22,P007,6.36,Gulab Jamun
+2026-12-22,P008,6.57,Kaju Katli
+2026-12-22,P009,2.71,Egg Curry
+2026-12-22,P010,1.86,Samosa Pack
+2026-12-22,P011,2.76,Fish Fry
+2026-12-22,P012,7.94,Chicken Tikka
+2026-12-22,P013,3.99,Mutton Biryani
+2026-12-22,P014,2.91,Fish Curry
+2026-12-22,P015,1.44,Mango Shake
+2026-12-22,P016,2.66,Motichoor Laddu
+2026-12-22,P017,3.39,Lemonade
+2026-12-22,P018,1.36,Badam Milk
+2026-12-22,P019,4.23,Cold Coffee
+2026-12-22,P020,5.55,Chicken Roll
+2026-12-22,P021,4.22,Aloo Bhujia
+2026-12-22,P022,3.65,Peda
+2026-12-22,P023,4.16,Namkeen Mix
+2026-12-22,P024,2.02,Sugarcane Juice
+2026-12-22,P025,1.69,Aam Panna
+2026-12-22,P026,2.17,Mathri
+2026-12-22,P027,2.75,Khakhra
+2026-12-22,P028,3.2,Banana Chips
+2026-12-22,P029,4.18,Thandai
+2026-12-22,P030,3.67,Rose Sharbat
+2026-12-23,P001,9.83,Chicken Curry
+2026-12-23,P002,2.52,Sweet Lassi
+2026-12-23,P003,7.95,Rasgulla
+2026-12-23,P004,6.67,Chicken Biryani
+2026-12-23,P005,3.65,Mutton Curry
+2026-12-23,P006,1.51,Buttermilk
+2026-12-23,P007,6.64,Gulab Jamun
+2026-12-23,P008,7.27,Kaju Katli
+2026-12-23,P009,3.08,Egg Curry
+2026-12-23,P010,1.96,Samosa Pack
+2026-12-23,P011,3.3,Fish Fry
+2026-12-23,P012,9.63,Chicken Tikka
+2026-12-23,P013,4.75,Mutton Biryani
+2026-12-23,P014,3.79,Fish Curry
+2026-12-23,P015,1.55,Mango Shake
+2026-12-23,P016,3.14,Motichoor Laddu
+2026-12-23,P017,3.71,Lemonade
+2026-12-23,P018,1.52,Badam Milk
+2026-12-23,P019,4.83,Cold Coffee
+2026-12-23,P020,5.87,Chicken Roll
+2026-12-23,P021,4.47,Aloo Bhujia
+2026-12-23,P022,3.32,Peda
+2026-12-23,P023,4.36,Namkeen Mix
+2026-12-23,P024,2.13,Sugarcane Juice
+2026-12-23,P025,1.8,Aam Panna
+2026-12-23,P026,2.13,Mathri
+2026-12-23,P027,3.26,Khakhra
+2026-12-23,P028,3.48,Banana Chips
+2026-12-23,P029,4.46,Thandai
+2026-12-23,P030,3.83,Rose Sharbat
+2026-12-24,P001,9.66,Chicken Curry
+2026-12-24,P002,2.61,Sweet Lassi
+2026-12-24,P003,7.35,Rasgulla
+2026-12-24,P004,6.88,Chicken Biryani
+2026-12-24,P005,3.55,Mutton Curry
+2026-12-24,P006,1.51,Buttermilk
+2026-12-24,P007,7.9,Gulab Jamun
+2026-12-24,P008,6.71,Kaju Katli
+2026-12-24,P009,3.21,Egg Curry
+2026-12-24,P010,1.96,Samosa Pack
+2026-12-24,P011,3.02,Fish Fry
+2026-12-24,P012,9.18,Chicken Tikka
+2026-12-24,P013,4.51,Mutton Biryani
+2026-12-24,P014,3.49,Fish Curry
+2026-12-24,P015,1.54,Mango Shake
+2026-12-24,P016,3.15,Motichoor Laddu
+2026-12-24,P017,4.18,Lemonade
+2026-12-24,P018,1.52,Badam Milk
+2026-12-24,P019,4.47,Cold Coffee
+2026-12-24,P020,6.11,Chicken Roll
+2026-12-24,P021,4.91,Aloo Bhujia
+2026-12-24,P022,3.12,Peda
+2026-12-24,P023,4.41,Namkeen Mix
+2026-12-24,P024,2.42,Sugarcane Juice
+2026-12-24,P025,1.8,Aam Panna
+2026-12-24,P026,2.14,Mathri
+2026-12-24,P027,3.12,Khakhra
+2026-12-24,P028,3.88,Banana Chips
+2026-12-24,P029,4.17,Thandai
+2026-12-24,P030,4.21,Rose Sharbat
+2026-12-25,P001,10.62,Chicken Curry
+2026-12-25,P002,2.55,Sweet Lassi
+2026-12-25,P003,8.44,Rasgulla
+2026-12-25,P004,9.21,Chicken Biryani
+2026-12-25,P005,4.49,Mutton Curry
+2026-12-25,P006,1.53,Buttermilk
+2026-12-25,P007,9.27,Gulab Jamun
+2026-12-25,P008,7.78,Kaju Katli
+2026-12-25,P009,3.76,Egg Curry
+2026-12-25,P010,2.05,Samosa Pack
+2026-12-25,P011,3.92,Fish Fry
+2026-12-25,P012,10.42,Chicken Tikka
+2026-12-25,P013,5.72,Mutton Biryani
+2026-12-25,P014,4.48,Fish Curry
+2026-12-25,P015,1.57,Mango Shake
+2026-12-25,P016,3.65,Motichoor Laddu
+2026-12-25,P017,3.86,Lemonade
+2026-12-25,P018,1.54,Badam Milk
+2026-12-25,P019,5.44,Cold Coffee
+2026-12-25,P020,8.19,Chicken Roll
+2026-12-25,P021,5.71,Aloo Bhujia
+2026-12-25,P022,4.48,Peda
+2026-12-25,P023,4.9,Namkeen Mix
+2026-12-25,P024,2.16,Sugarcane Juice
+2026-12-25,P025,1.82,Aam Panna
+2026-12-25,P026,2.14,Mathri
+2026-12-25,P027,3.87,Khakhra
+2026-12-25,P028,4.06,Banana Chips
+2026-12-25,P029,5.19,Thandai
+2026-12-25,P030,4.14,Rose Sharbat
+2026-12-26,P001,12.16,Chicken Curry
+2026-12-26,P002,3.14,Sweet Lassi
+2026-12-26,P003,11.61,Rasgulla
+2026-12-26,P004,10.05,Chicken Biryani
+2026-12-26,P005,5.17,Mutton Curry
+2026-12-26,P006,1.71,Buttermilk
+2026-12-26,P007,10.17,Gulab Jamun
+2026-12-26,P008,8.43,Kaju Katli
+2026-12-26,P009,4.91,Egg Curry
+2026-12-26,P010,2.22,Samosa Pack
+2026-12-26,P011,4.59,Fish Fry
+2026-12-26,P012,11.93,Chicken Tikka
+2026-12-26,P013,7.48,Mutton Biryani
+2026-12-26,P014,4.86,Fish Curry
+2026-12-26,P015,1.76,Mango Shake
+2026-12-26,P016,4.26,Motichoor Laddu
+2026-12-26,P017,4.2,Lemonade
+2026-12-26,P018,1.71,Badam Milk
+2026-12-26,P019,5.53,Cold Coffee
+2026-12-26,P020,8.69,Chicken Roll
+2026-12-26,P021,5.71,Aloo Bhujia
+2026-12-26,P022,4.34,Peda
+2026-12-26,P023,5.44,Namkeen Mix
+2026-12-26,P024,2.46,Sugarcane Juice
+2026-12-26,P025,2.03,Aam Panna
+2026-12-26,P026,2.54,Mathri
+2026-12-26,P027,3.47,Khakhra
+2026-12-26,P028,4.0,Banana Chips
+2026-12-26,P029,4.83,Thandai
+2026-12-26,P030,4.11,Rose Sharbat
+2026-12-27,P001,14.15,Chicken Curry
+2026-12-27,P002,3.4,Sweet Lassi
+2026-12-27,P003,9.95,Rasgulla
+2026-12-27,P004,11.11,Chicken Biryani
+2026-12-27,P005,5.69,Mutton Curry
+2026-12-27,P006,1.73,Buttermilk
+2026-12-27,P007,10.11,Gulab Jamun
+2026-12-27,P008,9.71,Kaju Katli
+2026-12-27,P009,5.49,Egg Curry
+2026-12-27,P010,2.35,Samosa Pack
+2026-12-27,P011,5.48,Fish Fry
+2026-12-27,P012,14.19,Chicken Tikka
+2026-12-27,P013,8.68,Mutton Biryani
+2026-12-27,P014,6.27,Fish Curry
+2026-12-27,P015,1.79,Mango Shake
+2026-12-27,P016,4.71,Motichoor Laddu
+2026-12-27,P017,4.8,Lemonade
+2026-12-27,P018,1.76,Badam Milk
+2026-12-27,P019,5.18,Cold Coffee
+2026-12-27,P020,10.86,Chicken Roll
+2026-12-27,P021,5.6,Aloo Bhujia
+2026-12-27,P022,4.08,Peda
+2026-12-27,P023,5.02,Namkeen Mix
+2026-12-27,P024,3.12,Sugarcane Juice
+2026-12-27,P025,2.16,Aam Panna
+2026-12-27,P026,2.77,Mathri
+2026-12-27,P027,3.68,Khakhra
+2026-12-27,P028,3.89,Banana Chips
+2026-12-27,P029,5.77,Thandai
+2026-12-27,P030,5.05,Rose Sharbat

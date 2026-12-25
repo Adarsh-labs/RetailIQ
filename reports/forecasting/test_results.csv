@@ -1,0 +1,3 @@
+method,MAE,RMSE,WAPE_%
+Gradient Boosting,1.699,2.254,37.149
+8-week weekday average,1.793,2.351,39.19
